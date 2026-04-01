@@ -1,0 +1,13 @@
+{
+  "name": "octopus",
+  "description": "AI-powered code review plugins by Octopus",
+  "plugins": [
+    {
+      "name": "octopus",
+      "source": {
+        "type": "github",
+        "repo": "octopusreview/claude-plugin"
+      }
+    }
+  ]
+}
