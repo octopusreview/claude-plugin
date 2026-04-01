@@ -1,13 +1,21 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "octopus",
   "description": "AI-powered code review plugins by Octopus",
+  "owner": {
+    "name": "Octopus",
+    "email": "support@octopus-review.ai"
+  },
   "plugins": [
     {
       "name": "octopus",
+      "description": "AI-powered code review in Claude Code, powered by Octopus",
       "source": {
-        "type": "github",
-        "repo": "octopusreview/claude-plugin"
-      }
+        "source": "url",
+        "url": "https://github.com/octopusreview/claude-plugin.git",
+        "sha": "1d9c5b3000cd7146d48def29a9673e4d6bbe266f"
+      },
+      "homepage": "https://octopus-review.ai"
     }
   ]
 }
