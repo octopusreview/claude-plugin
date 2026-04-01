@@ -9,11 +9,7 @@
     {
       "name": "octopus",
       "description": "AI-powered code review in Claude Code, powered by Octopus",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/octopusreview/claude-plugin.git",
-        "sha": "c83af9a"
-      },
+      "source": ".",
       "homepage": "https://octopus-review.ai"
     }
   ]
