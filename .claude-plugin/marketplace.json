@@ -1,6 +1,5 @@
 {
   "name": "octopus",
-  "description": "AI-powered code review plugins by Octopus",
   "owner": {
     "name": "Octopus",
     "email": "support@octopus-review.ai"
@@ -9,8 +8,7 @@
     {
       "name": "octopus",
       "description": "AI-powered code review in Claude Code, powered by Octopus",
-      "source": ".",
-      "homepage": "https://octopus-review.ai"
+      "source": "."
     }
   ]
 }
