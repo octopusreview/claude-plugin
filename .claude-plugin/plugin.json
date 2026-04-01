@@ -1,0 +1,14 @@
+{
+  "name": "octopus",
+  "version": "1.0.0",
+  "description": "AI-powered code review in Claude Code, powered by Octopus",
+  "homepage": "https://octopus-review.ai/docs/cli/claude-code-integration",
+  "author": {
+    "name": "Octopus",
+    "email": "support@octopus-review.ai",
+    "url": "https://octopus-review.ai"
+  },
+  "repository": "https://github.com/nicidob/octopus-claude-plugin",
+  "license": "MIT",
+  "keywords": ["code-review", "ai", "octopus", "claude-code", "pr-review"]
+}
