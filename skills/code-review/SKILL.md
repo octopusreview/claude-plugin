@@ -27,7 +27,7 @@ Before running any review, check prerequisites:
 
 If not installed, guide the user:
 ```bash
-curl -fsSL https://octopus-review.ai/install.sh | sh
+npm link octopus
 ```
 
 2. **Authentication:**

@@ -18,11 +18,7 @@ Before running a review, verify the following:
 
 If not found, instruct the user to install it:
 ```bash
-# macOS / Linux
-curl -fsSL https://octopus-review.ai/install.sh | sh
-
-# Windows (PowerShell)
-irm https://octopus-review.ai/install.ps1 | iex
+npm link octopus
 ```
 
 2. **User is authenticated:**

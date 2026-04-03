@@ -13,17 +13,34 @@ AI-powered code review in Claude Code, powered by [Octopus](https://octopus-revi
 
 ## Prerequisites
 
-### 1. Install Octopus CLI
+### 1. GitHub CLI (required)
+
+The plugin requires the [GitHub CLI (`gh`)](https://cli.github.com/) to interact with pull requests.
 
 ```bash
-# macOS / Linux
-curl -fsSL https://octopus-review.ai/install.sh | sh
+# macOS
+brew install gh
 
-# Windows (PowerShell)
-irm https://octopus-review.ai/install.ps1 | iex
+# Linux (Debian/Ubuntu)
+sudo apt install gh
+
+# Windows
+winget install GitHub.cli
 ```
 
-### 2. Authenticate
+After installing, authenticate:
+
+```bash
+gh auth login
+```
+
+### 2. Install Octopus CLI
+
+```bash
+npm link octopus
+```
+
+### 3. Authenticate
 
 ```bash
 octopus login
@@ -37,7 +54,7 @@ Alternatively, use a token:
 octopus login --token oct_your_api_token
 ```
 
-### 3. Install the Plugin
+### 4. Install the Plugin
 
 From the Claude Code Plugin Marketplace:
 
