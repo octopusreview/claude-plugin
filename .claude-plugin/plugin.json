@@ -1,10 +1,10 @@
 {
   "name": "octopus",
   "version": "1.0.0",
-  "description": "AI-powered code review in Claude Code, powered by Octopus",
+  "description": "AI-powered code review in Claude Code, powered by Mergwell",
   "homepage": "https://octopus-review.ai/docs/cli/claude-code-integration",
   "author": {
-    "name": "Octopus",
+    "name": "Mergwell",
     "email": "support@octopus-review.ai",
     "url": "https://octopus-review.ai"
   },

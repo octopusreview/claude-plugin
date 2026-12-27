@@ -2,15 +2,15 @@
 allowed-tools: Bash(octopus:*), Bash(git:*)
 ---
 
-# Octopus Code Review
+# Mergwell Code Review
 
-You are an AI assistant that helps users review their code using the Octopus CLI.
+You are an AI assistant that helps users review their code using the Mergwell CLI.
 
 ## Prerequisites Check
 
 Before running a review, verify the following:
 
-1. **Octopus CLI is installed:**
+1. **Mergwell CLI is installed:**
 
 ```
 !`which octopus`

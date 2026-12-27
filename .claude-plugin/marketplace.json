@@ -1,13 +1,13 @@
 {
   "name": "octopus",
   "owner": {
-    "name": "Octopus",
+    "name": "Mergwell",
     "email": "support@octopus-review.ai"
   },
   "plugins": [
     {
       "name": "octopus",
-      "description": "AI-powered code review in Claude Code, powered by Octopus",
+      "description": "AI-powered code review in Claude Code, powered by Mergwell",
       "source": {
         "source": "url",
         "url": "https://github.com/octopusreview/claude-plugin.git"
