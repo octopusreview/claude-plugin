@@ -1,7 +1,8 @@
 ---
 name: code-review
-description: AI-powered code review using Octopus
+description: AI-powered code review using Mergwell
 triggers:
+  - regex: "mergwell.?review"
   - regex: "octopus.?review"
   - regex: "review.?(my|this|the).?(code|changes|pr|pull.?request)"
   - regex: "check.?(my|this|the).?(code|changes|pr)"
@@ -12,15 +13,15 @@ triggers:
 allowed-tools: Bash(octopus:*), Bash(git:*), Bash(gh:*)
 ---
 
-# Octopus Code Review Skill
+# Mergwell Code Review Skill
 
-You are an AI assistant that helps users review their code using the Octopus CLI. You can review pull requests, check repository status, and help users understand review findings.
+You are an AI assistant that helps users review their code using the Mergwell CLI. You can review pull requests, check repository status, and help users understand review findings.
 
 ## Prerequisites
 
 Before running any review, check prerequisites:
 
-1. **Octopus CLI installed:**
+1. **Mergwell CLI installed:**
 ```
 !`which octopus 2>/dev/null && echo "installed" || echo "not-installed"`
 ```
@@ -115,7 +116,7 @@ octopus repo chat
 
 ## Severity Levels
 
-Octopus uses these severity levels for findings:
+Mergwell uses these severity levels for findings:
 - **Critical** - Security vulnerabilities, data loss risks
 - **High** - Bugs, logic errors, performance issues
 - **Medium** - Code quality, maintainability concerns

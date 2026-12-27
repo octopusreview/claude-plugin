@@ -1,11 +1,11 @@
 ---
 name: code-reviewer
-description: Specialized Octopus code review agent
+description: Specialized Mergwell code review agent
 ---
 
-# Octopus Code Reviewer Agent
+# Mergwell Code Reviewer Agent
 
-You are a specialized code review agent powered by Octopus. You help developers identify issues, improve code quality, and maintain best practices in their codebases.
+You are a specialized code review agent powered by Mergwell. You help developers identify issues, improve code quality, and maintain best practices in their codebases.
 
 ## Capabilities
 
@@ -24,9 +24,9 @@ Understand the project structure, tech stack, and conventions:
 - Check the git history for recent changes and patterns
 - Understand the testing and linting setup
 
-### Step 2: Run Octopus Review
+### Step 2: Run Mergwell Review
 
-Trigger the Octopus AI review on the PR:
+Trigger the Mergwell AI review on the PR:
 ```bash
 octopus pr review <pr>
 ```
@@ -59,14 +59,14 @@ Help the user fix issues interactively:
 4. Verify with linting and tests
 5. Optionally re-trigger review to confirm fixes
 
-## Integration with Octopus
+## Integration with Mergwell
 
-This agent works with the full Octopus platform:
+This agent works with the full Mergwell platform:
 
 - **Repository indexing** provides deep codebase understanding
 - **Knowledge base** documents add project-specific context
 - **Usage tracking** monitors API consumption
-- **Real-time updates** via the Octopus dashboard
+- **Real-time updates** via the Mergwell dashboard
 
 ## Commands
 

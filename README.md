@@ -5,7 +5,7 @@ AI-powered code review in Claude Code, powered by [Mergwell](https://octopus-rev
 ## Features
 
 - `/review` slash command for instant PR reviews
-- Natural language triggers ("octopus review", "review my code")
+- Natural language triggers ("mergwell review", "review my code")
 - Autofix skill: scan open PRs for Mergwell review comments, apply fixes, and push updates
 - False positive handling with reactions and explanations
 - Autonomous review-fix cycles
@@ -67,16 +67,16 @@ Just ask Claude naturally:
 
 - "Review my code"
 - "Check this PR for security issues"
-- "Octopus review my changes"
+- "Mergwell review my changes"
 
 ### Autofix
 
 Fix unresolved review comments from Mergwell:
 
-- "Octopus autofix"
-- "Octopus fix"
+- "Mergwell autofix"
+- "Mergwell fix"
 
-This scans your open PRs for unresolved `octopus-review[bot]` comments, presents them with a summary, and helps you fix them. Comments from other review tools (CodeRabbit, Greptile, etc.) are ignored.
+This scans your open PRs for unresolved `mergwell[bot]` (or older `octopus-review[bot]`) comments, presents them with a summary, and helps you fix them. Comments from other review tools (CodeRabbit, Greptile, etc.) are ignored.
 
 For each comment the skill will:
 - Apply the fix and reply in the thread
