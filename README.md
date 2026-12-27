@@ -1,19 +1,19 @@
-# Octopus Claude Code Plugin
+# Mergwell Claude Code Plugin
 
-AI-powered code review in Claude Code, powered by [Octopus](https://octopus-review.ai).
+AI-powered code review in Claude Code, powered by [Mergwell](https://octopus-review.ai).
 
 ## Features
 
 - `/review` slash command for instant PR reviews
 - Natural language triggers ("octopus review", "review my code")
-- Autofix skill: scan open PRs for Octopus review comments, apply fixes, and push updates
+- Autofix skill: scan open PRs for Mergwell review comments, apply fixes, and push updates
 - False positive handling with reactions and explanations
 - Autonomous review-fix cycles
-- Full integration with the Octopus platform (indexing, knowledge base, analysis)
+- Full integration with the Mergwell platform (indexing, knowledge base, analysis)
 
 ## Prerequisites
 
-### 1. Install Octopus CLI
+### 1. Install Mergwell CLI
 
 ```bash
 # macOS / Linux
@@ -29,7 +29,7 @@ irm https://octopus-review.ai/install.ps1 | iex
 octopus login
 ```
 
-This opens your browser to authorize the CLI with your Octopus account.
+This opens your browser to authorize the CLI with your Mergwell account.
 
 Alternatively, use a token:
 
@@ -71,7 +71,7 @@ Just ask Claude naturally:
 
 ### Autofix
 
-Fix unresolved review comments from Octopus:
+Fix unresolved review comments from Mergwell:
 
 - "Octopus autofix"
 - "Octopus fix"
@@ -105,15 +105,15 @@ commands/
   review.md                # /review slash command
 skills/
   autofix/
-    SKILL.md               # Autofix skill (scan PRs, fix Octopus review comments)
+    SKILL.md               # Autofix skill (scan PRs, fix Mergwell review comments)
   code-review/
     SKILL.md               # Code review skill (natural language triggers)
 ```
 
 ## Links
 
-- [Octopus Website](https://octopus-review.ai)
-- [Octopus CLI Documentation](https://octopus-review.ai/docs/cli)
+- [Mergwell Website](https://octopus-review.ai)
+- [Mergwell CLI Documentation](https://octopus-review.ai/docs/cli)
 - [GitHub](https://github.com/nicidob/octopus-claude-plugin)
 
 ## License
